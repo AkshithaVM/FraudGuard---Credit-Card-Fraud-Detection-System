@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+
+# Dataset (large file, not meant for Git)
+data/
+
+# Trained model files (large, regenerable by running train_model.py)
+models/*.pkl
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment/secrets file (if you add one later)
+.env
+
+# VS Code workspace settings (optional — see note below)
+.vscode/
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
