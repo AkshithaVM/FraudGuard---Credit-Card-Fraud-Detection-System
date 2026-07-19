@@ -39,7 +39,7 @@ credit_card_fraud_detection/
 ### 1. Clone the repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/AkshithaVM/FraudGuard---Credit-Card-Fraud-Detection-System
 cd credit_card_fraud_detection
 ```
 
